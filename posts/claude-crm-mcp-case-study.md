@@ -1,5 +1,5 @@
 ---
-title: "How We Connected Claude Directly to a CRM \u2014 and What Changed for the Sales Team"
+title: "How We Connected Claude Directly to a CRM — and What Changed for the Sales Team"
 slug: claude-crm-mcp-case-study
 author: "Rhett John Esteban"
 date: ""

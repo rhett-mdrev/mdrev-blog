@@ -1,5 +1,5 @@
 ---
-title: "Why Most Leads Die in the First 5 Minutes \u2014 and How AI Fixes It"
+title: "Why Most Leads Die in the First 5 Minutes — and How AI Fixes It"
 slug: speed-to-lead-ai-follow-up
 author: "Rhett John Esteban"
 date: ""
